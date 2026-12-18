@@ -6,7 +6,7 @@ const outFile = path.join(__dirname, '..', 'public', 'manifest.json');
 
 function isAudioFile(filename) {
   const ext = path.extname(filename).toLowerCase();
-  return ['.mp3', '.wav', '.ogg', '.m4a', '.flac'].includes(ext);
+  return ['.mp3', '.wav', '.ogg', '.m4a', '.flac', '.webm'].includes(ext);
 }
 
 function scanFolder(folderPath, relPath = '') {
