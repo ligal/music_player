@@ -8,6 +8,8 @@ Usage
   public/music/Happy Songs/song1.mp3
   public/music/Happy Songs/song2.mp3
 
+- The manifest includes MP3, WAV, OGG, M4A, FLAC, and WebM files. Playback depends on browser support for the audio codec.
+
 - Generate manifest.json (the build script does this automatically before build):
   npm run generate-manifest
 
